@@ -4,4 +4,6 @@ Public repositories on GitHub are often used to share software. To make your app
 
 ## Chosen license
 Following a research process, the decision was made to adopt the MIT License due to its clear and simple nature, which enables easy comprehension by all users. Additionally, the license's permission for code reuse for any purpose was deemed fitting with the organization's vision, given their frequent code reuse.
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
