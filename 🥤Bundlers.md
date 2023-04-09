@@ -27,7 +27,6 @@ In short, Webpack is a bundling system. It takes all files that are somehow conn
 ---
 
 ## Comparison
-### Vergelijking
 |Gulp	| Webpack | 
 |-------|----------|
 |It is not easy to redo tasks. Code needs to be written separately to redo tasks if something goes wrong the first time. |It is easy to redo tasks because all files are loaded, and it knows where it failed. |
